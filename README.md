@@ -159,6 +159,13 @@ modification, or redistribution.
 
 ------------------------------------------------------------------------
 
+<p align="center">
+  <img src="docs/screenshot.webp"
+       alt="YouTube Cleaner Screenshot"
+       width="360">
+</p>
+------------------------------------------------------------------------
+
 # Türkçe
 
 YouTube Cleaner, YouTube hesabındaki **Beğenilen videolar** listesini ve
