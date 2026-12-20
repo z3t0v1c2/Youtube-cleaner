@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Cleaner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <h1 data-i18n="appTitle"></h1>
+    <select id="lang" aria-label="Dil / Language">
+      <option value="tr">Türkçe</option>
+      <option value="en">English</option>
+    </select>
+  </header>
+
+  <section id="running" class="running" hidden>
+    <span id="running-text"></span>
+    <button id="stop" type="button" data-i18n="stop"></button>
+  </section>
+  <p id="error" class="error" hidden></p>
+
+  <main id="cards"></main>
+
+  <p class="foot" data-i18n="foot"></p>
+
+  <template id="card-tpl">
+    <section class="card">
+      <h2 class="title"></h2>
+      <p class="desc"></p>
+      <button type="button" class="run" data-i18n="run"></button>
+      <p class="last muted"></p>
+      <hr>
+      <label class="row"><input type="checkbox" class="enabled"> <span data-i18n="auto"></span></label>
+      <div class="sched">
+        <label class="row"><span data-i18n="schedule"></span>
+          <select class="mode">
+            <option value="interval" data-i18n="mode.interval"></option>
+            <option value="daily" data-i18n="mode.daily"></option>
+          </select>
+        </label>
+        <label class="row interval-row"><span data-i18n="every.pre"></span>
+          <input type="number" class="every" min="1" value="1">
+          <select class="unit">
+            <option value="minutes" data-i18n="unit.minutes"></option>
+            <option value="hours" data-i18n="unit.hours"></option>
+            <option value="days" data-i18n="unit.days"></option>
+          </select>
+          <span data-i18n="every.post"></span>
+        </label>
+        <label class="row daily-row"><span data-i18n="at"></span> <input type="time" class="time" value="03:00"></label>
+        <p class="next muted"></p>
+      </div>
+    </section>
+  </template>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
